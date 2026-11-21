@@ -9,4 +9,4 @@ from the document editor; its document authoring feature history does not apply 
 
 - [003 — Design system and user journeys](003-design-system-user-journeys/spec.md): Complete for local acceptance; production rollout pending.
 
-- [004-static-deployment-cleanup](004-static-deployment-cleanup/spec.md): Static deployment cleanup; helper verified, Actions rollout pending.
+- [004-static-deployment-cleanup](004-static-deployment-cleanup/spec.md): Static deployment cleanup; helper tests, Actions rollout and live Nginx entrypoints verified.
