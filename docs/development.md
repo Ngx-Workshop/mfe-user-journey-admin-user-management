@@ -44,6 +44,14 @@ configured. Angular 21 with federation/build tooling 20 is an inherited constrai
 
 ## Production bundle verification
 
+The build pins `@angular/build` and `@angular-devkit/build-angular` to 21.2.27
+and uses one Webpack version (5.105.2) for Angular and module federation.
+Webpack 5.107.0 changed shared-module identifiers, which makes
+`license-webpack-plugin` 4.0.2 crash when extracting production licenses.
+Upgrade the builders and remove the Webpack override together once the license
+extractor supports the new format. Verify that the production build still emits
+`3rdpartylicenses.txt` and that `npm run test:bundle` passes.
+
 `npm run test:bundle` evaluates the built Component and Routes exposures before deployment.
 `npm run test:bundle-watch` checks an initial production compilation and two incremental
 compilations with isolated temporary output. These checks validate emitted code loading;
